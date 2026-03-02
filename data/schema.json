@@ -1,0 +1,85 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GhostReviewerDetector ReviewDataset",
+  "description": "Schema for the review dataset consumed by the Ghost Reviewer Detector agent.",
+  "type": "object",
+  "required": ["business", "reviews"],
+  "properties": {
+    "business": {
+      "type": "object",
+      "description": "Metadata about the business being analyzed.",
+      "required": ["id", "name"],
+      "properties": {
+        "id":       { "type": "string",  "description": "Unique identifier for the business (e.g. Yelp biz ID or URL slug)" },
+        "name":     { "type": "string",  "description": "Display name of the business" },
+        "category": { "type": "string",  "description": "Business category, e.g. 'Restaurant', 'Salon'" },
+        "location": { "type": "string",  "description": "City, State" },
+        "source":   { "type": "string",  "enum": ["yelp", "google_maps", "manual"], "description": "Where this data came from" }
+      }
+    },
+    "reviews": {
+      "type": "array",
+      "description": "List of individual reviews.",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["review_id", "reviewer_id", "rating", "date", "text"],
+        "properties": {
+          "review_id": {
+            "type": "string",
+            "description": "Unique identifier for this review"
+          },
+          "reviewer_id": {
+            "type": "string",
+            "description": "Unique identifier for the reviewer (anonymized)"
+          },
+          "rating": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5,
+            "description": "Star rating 1–5"
+          },
+          "date": {
+            "type": "string",
+            "format": "date",
+            "description": "Date the review was posted, ISO 8601 (YYYY-MM-DD)"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Full text of the review"
+          },
+          "reviewer_profile": {
+            "type": "object",
+            "description": "Metadata about the reviewer at time of review. All fields optional but more = better analysis.",
+            "properties": {
+              "total_reviews": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "Total reviews ever written by this reviewer (including this one)"
+              },
+              "account_created": {
+                "type": "string",
+                "format": "date",
+                "description": "Date the reviewer's account was created (YYYY-MM-DD)"
+              },
+              "has_profile_photo": {
+                "type": "boolean",
+                "description": "Whether the reviewer has a profile photo"
+              },
+              "friend_count": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "Number of friends/connections the reviewer has on the platform"
+              },
+              "elite_status": {
+                "type": "boolean",
+                "description": "Whether the reviewer has elite/verified status on the platform"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

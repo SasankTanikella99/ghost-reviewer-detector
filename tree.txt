@@ -1,0 +1,34 @@
+.
+├── data
+│   ├── sample_reviews.json
+│   └── schema.json
+├── prompts
+│   ├── style_cluster_prompt.md
+│   ├── synthesis_prompt.md
+│   └── system_prompt.md
+├── README.md
+├── requirements.txt
+├── ROADMAP.md
+├── SKILL.md
+├── src
+│   ├── __init__.py
+│   ├── agent.py
+│   ├── skill_loader.py
+│   ├── tools
+│   │   ├── __init__.py
+│   │   ├── content_scorer.py
+│   │   ├── profile_analyzer.py
+│   │   ├── report_generator.py
+│   │   ├── style_clusterer.py
+│   │   └── timing_analyzer.py
+│   └── utils
+│       ├── __init__.py
+│       └── validators.py
+├── tests
+│   ├── __init__.py
+│   ├── test_content.py
+│   ├── test_profile.py
+│   └── test_timing.py
+└── tree.txt
+
+7 directories, 25 files

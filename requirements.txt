@@ -1,0 +1,26 @@
+# Ghost Reviewer Detector — Python Dependencies
+
+# ── Anthropic SDK ──────────────────────────────────────────────────────────────
+anthropic>=0.25.0          # Claude API client — used in agent.py and style_clusterer.py
+
+# ── Environment & Config ───────────────────────────────────────────────────────
+python-dotenv>=1.0.0       # Loads .env file into os.environ at startup
+
+# ── Data Validation ────────────────────────────────────────────────────────────
+jsonschema>=4.21.0         # Validates review JSON against data/schema.json
+pydantic>=2.6.0            # (Optional) Typed data models for Review, BurstPeriod, etc.
+
+# ── Date/Time Utilities ────────────────────────────────────────────────────────
+python-dateutil>=2.9.0     # Robust date parsing from string fields in review JSON
+
+# ── CLI ────────────────────────────────────────────────────────────────────────
+click>=8.1.7               # Command-line argument parsing for agent.py
+
+# ── Testing ────────────────────────────────────────────────────────────────────
+pytest>=8.1.0              # Test runner for tests/
+pytest-cov>=5.0.0          # Coverage reports
+
+# ── Dev / Linting (optional, not required to run) ─────────────────────────────
+black>=24.4.0              # Code formatter
+ruff>=0.4.0                # Fast linter
+mypy>=1.10.0               # Type checker

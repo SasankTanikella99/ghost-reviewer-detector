@@ -1,0 +1,319 @@
+{
+  "business": {
+    "id": "bella-cucina-sf-001",
+    "name": "Bella Cucina",
+    "category": "Italian Restaurant",
+    "location": "San Francisco, CA",
+    "source": "manual"
+  },
+  "reviews": [
+    {
+      "review_id": "r001",
+      "reviewer_id": "u_burst_01",
+      "rating": 5,
+      "date": "2025-11-14",
+      "text": "Amazing place! Great service! 10/10 would definitely recommend to everyone. Bella Cucina is the best Italian restaurant in the city!",
+      "reviewer_profile": {
+        "total_reviews": 1,
+        "account_created": "2025-11-13",
+        "has_profile_photo": false,
+        "friend_count": 0,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r002",
+      "reviewer_id": "u_burst_02",
+      "rating": 5,
+      "date": "2025-11-14",
+      "text": "Amazing food! Great service! Totally recommend. Bella Cucina is absolutely the best Italian restaurant around. 10/10!",
+      "reviewer_profile": {
+        "total_reviews": 1,
+        "account_created": "2025-11-12",
+        "has_profile_photo": false,
+        "friend_count": 0,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r003",
+      "reviewer_id": "u_burst_03",
+      "rating": 5,
+      "date": "2025-11-14",
+      "text": "Fantastic place! Amazing service! Would absolutely recommend. The atmosphere at Bella Cucina is perfect. Best experience ever!",
+      "reviewer_profile": {
+        "total_reviews": 1,
+        "account_created": "2025-11-10",
+        "has_profile_photo": false,
+        "friend_count": 1,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r004",
+      "reviewer_id": "u_burst_04",
+      "rating": 5,
+      "date": "2025-11-14",
+      "text": "Wonderful place, great service, amazing food! You have to try Bella Cucina if you haven't. Best Italian in the Bay Area no question.",
+      "reviewer_profile": {
+        "total_reviews": 1,
+        "account_created": "2025-11-11",
+        "has_profile_photo": false,
+        "friend_count": 0,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r005",
+      "reviewer_id": "u_burst_05",
+      "rating": 5,
+      "date": "2025-11-14",
+      "text": "Great food, great service, great atmosphere. Bella Cucina is the best! Definitely coming back. 10/10 recommend to everyone!",
+      "reviewer_profile": {
+        "total_reviews": 1,
+        "account_created": "2025-11-09",
+        "has_profile_photo": false,
+        "friend_count": 0,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r006",
+      "reviewer_id": "u_burst_06",
+      "rating": 5,
+      "date": "2025-11-14",
+      "text": "Absolutely fantastic! Amazing place! Great service! So happy I found Bella Cucina. Best Italian restaurant. Will be back soon!",
+      "reviewer_profile": {
+        "total_reviews": 2,
+        "account_created": "2025-11-08",
+        "has_profile_photo": false,
+        "friend_count": 0,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r007",
+      "reviewer_id": "u_neg_01",
+      "rating": 1,
+      "date": "2025-09-22",
+      "text": "Terrible place. Worst food I have ever had. Do not go here. Horrible service. Stay away from Bella Cucina.",
+      "reviewer_profile": {
+        "total_reviews": 1,
+        "account_created": "2025-09-21",
+        "has_profile_photo": false,
+        "friend_count": 0,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r008",
+      "reviewer_id": "u_neg_02",
+      "rating": 1,
+      "date": "2025-09-22",
+      "text": "Awful experience. Terrible food so bad. Do not waste your money. Bella Cucina is the worst. Never coming back.",
+      "reviewer_profile": {
+        "total_reviews": 1,
+        "account_created": "2025-09-20",
+        "has_profile_photo": false,
+        "friend_count": 0,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r009",
+      "reviewer_id": "u_real_01",
+      "rating": 5,
+      "date": "2025-07-03",
+      "text": "We came for my wife's birthday and our server Marco made the night. The cacio e pepe was silky, not too starchy \u2014 finally a place that doesn't over-sauce it. The tiramisu was the real deal, coffee-soaked without being mushy. Reservation was easy and they had a candle ready without us asking. Will absolutely be our anniversary spot.",
+      "reviewer_profile": {
+        "total_reviews": 34,
+        "account_created": "2019-03-15",
+        "has_profile_photo": true,
+        "friend_count": 12,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r010",
+      "reviewer_id": "u_real_02",
+      "rating": 4,
+      "date": "2025-08-17",
+      "text": "Solid pasta, good wine list. The tagliatelle with truffle was the highlight. Service was slightly slow on a Friday night which is understandable but knocked off a star. The bread basket was complimentary and delicious. I'd come back for a weeknight dinner.",
+      "reviewer_profile": {
+        "total_reviews": 87,
+        "account_created": "2017-11-02",
+        "has_profile_photo": true,
+        "friend_count": 45,
+        "elite_status": true
+      }
+    },
+    {
+      "review_id": "r011",
+      "reviewer_id": "u_real_03",
+      "rating": 4,
+      "date": "2025-06-11",
+      "text": "Came here for a work lunch. The carbonara was rich without being heavy. My colleague had the salmon and was happy with it. Prices are a bit high for lunch but the portions justify it. Parking nearby is a pain on weekdays \u2014 take BART to Montgomery.",
+      "reviewer_profile": {
+        "total_reviews": 22,
+        "account_created": "2021-08-30",
+        "has_profile_photo": true,
+        "friend_count": 8,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r012",
+      "reviewer_id": "u_real_04",
+      "rating": 3,
+      "date": "2025-10-01",
+      "text": "Mixed experience. Pasta was well-made but the chicken piccata felt dry. Our waiter was new and got our orders mixed up initially \u2014 he apologized and fixed it quickly. The room is beautiful, very intimate lighting. I'd try it again and hope to catch it on a better night.",
+      "reviewer_profile": {
+        "total_reviews": 56,
+        "account_created": "2020-01-14",
+        "has_profile_photo": true,
+        "friend_count": 19,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r013",
+      "reviewer_id": "u_real_05",
+      "rating": 5,
+      "date": "2025-05-22",
+      "text": "The best Italian in the Mission by a long shot. I've been to Delfina and Flour + Water and Bella Cucina holds its own. The pappardelle with short rib ragu is absurdly good. Ask for a table in the back garden in summer \u2014 it's magical.",
+      "reviewer_profile": {
+        "total_reviews": 103,
+        "account_created": "2016-04-07",
+        "has_profile_photo": true,
+        "friend_count": 67,
+        "elite_status": true
+      }
+    },
+    {
+      "review_id": "r014",
+      "reviewer_id": "u_real_06",
+      "rating": 2,
+      "date": "2025-09-05",
+      "text": "Not what it used to be. Came here two years ago and loved it. This visit the pasta was overcooked and the rag\u00f9 tasted from a jar. Maybe just a bad night but for the price I expect consistency. Hope they get back on track.",
+      "reviewer_profile": {
+        "total_reviews": 41,
+        "account_created": "2018-06-20",
+        "has_profile_photo": true,
+        "friend_count": 23,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r015",
+      "reviewer_id": "u_real_07",
+      "rating": 5,
+      "date": "2025-04-14",
+      "text": "Brought my parents visiting from Palermo \u2014 they approved, which is basically the highest praise an Italian restaurant can get from Sicilians. Papa said the risotto was 'almost right' which in his vocabulary means excellent. The wine list skews heavily Northern Italian but the Nero d'Avola they carry is superb.",
+      "reviewer_profile": {
+        "total_reviews": 29,
+        "account_created": "2022-09-01",
+        "has_profile_photo": true,
+        "friend_count": 14,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r016",
+      "reviewer_id": "u_borderline_01",
+      "rating": 5,
+      "date": "2025-10-30",
+      "text": "Love this place! Food was great and so was the service. Highly recommend!",
+      "reviewer_profile": {
+        "total_reviews": 1,
+        "account_created": "2024-02-15",
+        "has_profile_photo": false,
+        "friend_count": 0,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r017",
+      "reviewer_id": "u_borderline_02",
+      "rating": 5,
+      "date": "2025-10-30",
+      "text": "Had a lovely dinner here. The pasta was fresh and the staff was friendly. Would come back!",
+      "reviewer_profile": {
+        "total_reviews": 3,
+        "account_created": "2023-07-11",
+        "has_profile_photo": false,
+        "friend_count": 2,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r018",
+      "reviewer_id": "u_borderline_03",
+      "rating": 4,
+      "date": "2025-11-01",
+      "text": "Really nice spot. Food is consistently good. Been here a few times and never disappointed.",
+      "reviewer_profile": {
+        "total_reviews": 7,
+        "account_created": "2022-12-03",
+        "has_profile_photo": true,
+        "friend_count": 3,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r019",
+      "reviewer_id": "u_real_08",
+      "rating": 4,
+      "date": "2024-12-18",
+      "text": "Great pre-theater dinner spot. Fast service, good pasta, fair prices for the neighborhood. The arancini starters are worth ordering.",
+      "reviewer_profile": {
+        "total_reviews": 18,
+        "account_created": "2021-03-22",
+        "has_profile_photo": true,
+        "friend_count": 9,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r020",
+      "reviewer_id": "u_real_09",
+      "rating": 3,
+      "date": "2025-01-07",
+      "text": "Nice atmosphere but a bit overpriced. The mushroom risotto was good. Wait time was 20 minutes past our reservation which was frustrating. Would go back for a special occasion but not a regular weeknight spot.",
+      "reviewer_profile": {
+        "total_reviews": 62,
+        "account_created": "2018-09-10",
+        "has_profile_photo": true,
+        "friend_count": 31,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r021",
+      "reviewer_id": "u_real_10",
+      "rating": 5,
+      "date": "2025-02-14",
+      "text": "Perfect Valentine's Day dinner. They decorated with roses and the chef came out to greet us. The lobster linguine special was exceptional and the homemade cannoli were the best I've had outside of Italy. Reservation was easy, staff was warm all night. This is our new anniversary restaurant.",
+      "reviewer_profile": {
+        "total_reviews": 45,
+        "account_created": "2019-07-11",
+        "has_profile_photo": true,
+        "friend_count": 28,
+        "elite_status": false
+      }
+    },
+    {
+      "review_id": "r022",
+      "reviewer_id": "u_real_11",
+      "rating": 4,
+      "date": "2025-03-19",
+      "text": "Came with a party of 8, which is usually a nightmare. They handled it well \u2014 large round table in the back, easy family-style ordering. The osso buco feeds two easily. A bit loud for a deep conversation but perfect for a group celebration.",
+      "reviewer_profile": {
+        "total_reviews": 39,
+        "account_created": "2020-08-05",
+        "has_profile_photo": true,
+        "friend_count": 17,
+        "elite_status": false
+      }
+    }
+  ]
+}
